@@ -1,0 +1,823 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\controllers\\course\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\controllers\\course\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\interface\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\interface\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\interface\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\interface\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\dtos\\extendeddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\dtos\\extendeddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\controllers\\course\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\controllers\\course\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\controllers\\course\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\controllers\\course\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\instructorcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\instructorcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\interface\\iinstructorcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\interface\\iinstructorcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\interface\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\interface\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\instructorcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\instructorcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\interface\\iinstructorcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\interface\\iinstructorcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\interface\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\interface\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\dtos\\assignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\dtos\\assignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\admincourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\admincourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\interface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\interface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\controllers\\course\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\controllers\\course\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\interface\\iadmincourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\interface\\iadmincourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\admincourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\admincourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\interface\\iadmincourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\interface\\iadmincourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\olms_webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\olms_webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF05E045-3395-4954-A480-9E5DD989E8A6}|OLMS_WebAPI\\OLMS_WebAPI.csproj|solutionrelative:olms_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\quizresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\quizresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\submission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\submission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_services\\olms_services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74AFDF36-6F9C-4217-975A-487302BCF0A4}|OLMS_Services\\OLMS_Services.csproj|solutionrelative:olms_services\\olms_services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_prepositories\\dbcontext\\olmscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DCB81E-2C7A-4522-80E8-83F6677E8979}|OLMS_Prepositories\\OLMS_Prepositories.csproj|solutionrelative:olms_prepositories\\dbcontext\\olmscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|d:\\program files\\downloads\\swd392\\swd392_online learning management service\\olms_entities\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D785D9-47B3-425C-96ED-23977DE29839}|OLMS_Entities\\OLMS_Entities.csproj|solutionrelative:olms_entities\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\CourseController.cs",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\Controllers\\Course\\CourseController.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\CourseController.cs",
+              "RelativeToolTip": "OLMS_WebAPI\\Controllers\\Course\\CourseController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwEQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:56:40.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\StudentController.cs",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\Controllers\\Course\\StudentController.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\StudentController.cs",
+              "RelativeToolTip": "OLMS_WebAPI\\Controllers\\Course\\StudentController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAiwJAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:53:35.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\InstructorController.cs",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\Controllers\\Course\\InstructorController.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\InstructorController.cs",
+              "RelativeToolTip": "OLMS_WebAPI\\Controllers\\Course\\InstructorController.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAUwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:35:19.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseDTO.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\CourseDTO.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\DTOs\\CourseDTO.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\CourseDTO.cs",
+              "RelativeToolTip": "OLMS_Services\\DTOs\\CourseDTO.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA9wDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:52:26.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExtendedDTOs.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\ExtendedDTOs.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\DTOs\\ExtendedDTOs.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\ExtendedDTOs.cs",
+              "RelativeToolTip": "OLMS_Services\\DTOs\\ExtendedDTOs.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAA5wKIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T01:17:09.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\Interface\\IStudentRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IStudentRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\Interface\\IStudentRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA4wCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:52:01.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\StudentRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\StudentRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\StudentRepository.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswG0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:52:28.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\StudentService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\StudentService.cs",
+              "RelativeToolTip": "OLMS_Services\\StudentService.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAqwGUBAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:53:08.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IStudentService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\Interface\\IStudentService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IStudentService.cs",
+              "RelativeToolTip": "OLMS_Services\\Interface\\IStudentService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:52:48.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\CourseService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\CourseService.cs",
+              "RelativeToolTip": "OLMS_Services\\CourseService.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAqwKQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:54:21.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InstructorCourseService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\InstructorCourseService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\InstructorCourseService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\InstructorCourseService.cs",
+              "RelativeToolTip": "OLMS_Services\\InstructorCourseService.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAAA6wB4BAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:29:32.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IInstructorCourseService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IInstructorCourseService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\Interface\\IInstructorCourseService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IInstructorCourseService.cs",
+              "RelativeToolTip": "OLMS_Services\\Interface\\IInstructorCourseService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:28:52.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\ICourseService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\Interface\\ICourseService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\ICourseService.cs",
+              "RelativeToolTip": "OLMS_Services\\Interface\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:53:15.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InstructorCourseRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\InstructorCourseRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\InstructorCourseRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\InstructorCourseRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\InstructorCourseRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAqwFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:28:21.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IInstructorCourseRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IInstructorCourseRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\Interface\\IInstructorCourseRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IInstructorCourseRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\Interface\\IInstructorCourseRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:26:48.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\CourseRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\CourseRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\CourseRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwCgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:53:34.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\Interface\\ICourseRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\ICourseRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\Interface\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:53:17.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Material.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Material.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Material.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Material.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:35:05.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryDTO.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\CategoryDTO.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\DTOs\\CategoryDTO.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\CategoryDTO.cs",
+              "RelativeToolTip": "OLMS_Services\\DTOs\\CategoryDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T01:40:33.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthDTO.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\AuthDTO.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\DTOs\\AuthDTO.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\AuthDTO.cs",
+              "RelativeToolTip": "OLMS_Services\\DTOs\\AuthDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:51:50.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AssignmentDTO.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\AssignmentDTO.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\DTOs\\AssignmentDTO.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\DTOs\\AssignmentDTO.cs",
+              "RelativeToolTip": "OLMS_Services\\DTOs\\AssignmentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:47:10.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminCourseService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\AdminCourseService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\AdminCourseService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\AdminCourseService.cs",
+              "RelativeToolTip": "OLMS_Services\\AdminCourseService.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAqwK8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:34:23.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Instructor.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Instructor.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Instructor.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Instructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:19:01.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Auth\\AuthController.cs",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\Controllers\\Auth\\AuthController.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Auth\\AuthController.cs",
+              "RelativeToolTip": "OLMS_WebAPI\\Controllers\\Auth\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwv0UAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:02:27.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\AuthService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\AuthService.cs",
+              "RelativeToolTip": "OLMS_Services\\AuthService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAUwG4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:02:07.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IAuthService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\Interface\\IAuthService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IAuthService.cs",
+              "RelativeToolTip": "OLMS_Services\\Interface\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:01:44.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\UserRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\UserRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\UserRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwvz4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:58:30.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\Interface\\IUserRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IUserRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\Interface\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:58:27.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\AdminController.cs",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\Controllers\\Course\\AdminController.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Controllers\\Course\\AdminController.cs",
+              "RelativeToolTip": "OLMS_WebAPI\\Controllers\\Course\\AdminController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwFgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:34:53.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAdminCourseService.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IAdminCourseService.cs",
+              "RelativeDocumentMoniker": "OLMS_Services\\Interface\\IAdminCourseService.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\Interface\\IAdminCourseService.cs",
+              "RelativeToolTip": "OLMS_Services\\Interface\\IAdminCourseService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wB4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:34:00.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\Program.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\Program.cs",
+              "RelativeToolTip": "OLMS_WebAPI\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAqwFAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:59:48.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminCourseRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\AdminCourseRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\AdminCourseRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\AdminCourseRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\AdminCourseRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwDYAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:33:28.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAdminCourseRepository.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IAdminCourseRepository.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\Interface\\IAdminCourseRepository.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\Interface\\IAdminCourseRepository.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\Interface\\IAdminCourseRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:33:06.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OLMS_WebAPI.http",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\OLMS_WebAPI.http",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\OLMS_WebAPI.http",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\OLMS_WebAPI.http",
+              "RelativeToolTip": "OLMS_WebAPI\\OLMS_WebAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-18T09:36:12.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "OLMS_WebAPI\\appsettings.json",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_WebAPI\\appsettings.json",
+              "RelativeToolTip": "OLMS_WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T09:36:14.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Question.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Question.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Question.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T01:25:06.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "QuizResult.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\QuizResult.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\QuizResult.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\QuizResult.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\QuizResult.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T01:24:57.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Quiz.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Quiz.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Quiz.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Quiz.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Quiz.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T01:24:47.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Submission.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Submission.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Submission.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Submission.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Submission.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:55:24.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OLMS_Services.csproj",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\OLMS_Services.csproj",
+              "RelativeDocumentMoniker": "OLMS_Services\\OLMS_Services.csproj",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Services\\OLMS_Services.csproj",
+              "RelativeToolTip": "OLMS_Services\\OLMS_Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-19T00:34:16.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OLMSContext.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\DBContext\\OLMSContext.cs",
+              "RelativeDocumentMoniker": "OLMS_Prepositories\\DBContext\\OLMSContext.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Prepositories\\DBContext\\OLMSContext.cs",
+              "RelativeToolTip": "OLMS_Prepositories\\DBContext\\OLMSContext.cs",
+              "ViewState": "AgIAAIwBAAAAAAAAAAAkwJ4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:14:40.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Student.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Student.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Student.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA+wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:18:24.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Course.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Course.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Course.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:18:37.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Comment.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Comment.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Comment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:18:55.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\User.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\User.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\User.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\User.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA/wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:19:10.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Lesson.cs",
+              "DocumentMoniker": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Lesson.cs",
+              "RelativeDocumentMoniker": "OLMS_Entities\\Models\\Lesson.cs",
+              "ToolTip": "D:\\Program Files\\Downloads\\SWD392\\SWD392_Online Learning Management Service\\OLMS_Entities\\Models\\Lesson.cs",
+              "RelativeToolTip": "OLMS_Entities\\Models\\Lesson.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:56:17.109Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 120,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

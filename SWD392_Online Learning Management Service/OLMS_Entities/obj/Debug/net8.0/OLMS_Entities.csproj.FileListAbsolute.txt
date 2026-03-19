@@ -1,0 +1,11 @@
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\bin\Debug\net8.0\OLMS_Entities.deps.json
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\bin\Debug\net8.0\OLMS_Entities.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\bin\Debug\net8.0\OLMS_Entities.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\OLMS_Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\OLMS_Entities.AssemblyInfoInputs.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\OLMS_Entities.AssemblyInfo.cs
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\OLMS_Entities.csproj.CoreCompileInputs.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\OLMS_Entities.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\refint\OLMS_Entities.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\OLMS_Entities.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Entities\obj\Debug\net8.0\ref\OLMS_Entities.dll

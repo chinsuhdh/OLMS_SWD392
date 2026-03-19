@@ -1,0 +1,17 @@
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\bin\Debug\net8.0\OLMS_Prepositories.deps.json
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\bin\Debug\net8.0\OLMS_Prepositories.runtimeconfig.json
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\bin\Debug\net8.0\OLMS_Prepositories.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\bin\Debug\net8.0\OLMS_Prepositories.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\bin\Debug\net8.0\OLMS_Entities.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\bin\Debug\net8.0\OLMS_Entities.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.csproj.AssemblyReference.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.AssemblyInfoInputs.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.AssemblyInfo.cs
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.csproj.CoreCompileInputs.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Pre.FE14E9AD.Up2Date
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\refint\OLMS_Prepositories.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\OLMS_Prepositories.genruntimeconfig.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Prepositories\obj\Debug\net8.0\ref\OLMS_Prepositories.dll

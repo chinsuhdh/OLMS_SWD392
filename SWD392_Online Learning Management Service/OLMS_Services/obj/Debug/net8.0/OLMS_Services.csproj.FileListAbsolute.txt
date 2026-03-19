@@ -1,0 +1,17 @@
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\bin\Debug\net8.0\OLMS_Services.deps.json
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\bin\Debug\net8.0\OLMS_Services.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\bin\Debug\net8.0\OLMS_Services.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\bin\Debug\net8.0\OLMS_Entities.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\bin\Debug\net8.0\OLMS_Prepositories.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\bin\Debug\net8.0\OLMS_Prepositories.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\bin\Debug\net8.0\OLMS_Entities.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Services.csproj.AssemblyReference.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Services.AssemblyInfoInputs.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Services.AssemblyInfo.cs
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Services.csproj.CoreCompileInputs.cache
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Ser.D392CD4E.Up2Date
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Services.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\refint\OLMS_Services.dll
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\OLMS_Services.pdb
+D:\Program Files\Downloads\SWD392\SWD392_Online Learning Management Service\OLMS_Services\obj\Debug\net8.0\ref\OLMS_Services.dll
